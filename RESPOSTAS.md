@@ -1,4 +1,4 @@
-##Aula guiada de código e CI CD
+## Aula guiada de código e CI CD
 
 Roteiro do aluno
 Construa um pipeline para o quiz Cloud e DevOps. Em cada etapa, execute as ações, registre sua previsão e explique o resultado com evidências. Ao final, você terá acompanhado uma revisão do código desde o commit até a implantação.
@@ -12,7 +12,7 @@ Gabriel Marques Rosario dos Santos
 Repositório : https://github.com/Gabriel2k05/Atividade-CI-CD
 Endereço publicado : https://github.com/Gabriel2k05/Atividade-CI-CD
 
-#Organização da prática
+# Organização da prática
 Aula 1 com 10 minutos de orientação e etapas 1 a 6. Aula 2 com etapas 7 a 12. Tempo total sugerido de quatro horas, sujeito ao ritmo da turma e à disponibilidade do GitHub.
 Alterne as funções de navegação, leitura e registro das respostas. Q01 a Q22 são discutidas em equipe. Q23 e Q24 são respondidas individualmente por cada integrante.
 Arquivos de apoio
@@ -20,7 +20,7 @@ Pasta ou arquivo
 Quando usar
 projeto_inicial
 
-#Etapas 2 a 4 com código da aplicação
+Etapas 2 a 4 com código da aplicação
 etapa_05
 Etapa 5 com testes e package.json atualizado
 workflows/01_ci_testes.yml
@@ -34,7 +34,7 @@ Como registrar a evidência
 Use links reais dos commits e das execuções. Copie o trecho do log que sustenta a explicação. Quando a pergunta pedir previsão, responda antes de executar e acrescente depois o que observou. Os arquivos completos do material são a referência para copiar código.
 O quiz usa HTML, CSS, JavaScript e testes nativos do Node.js. Os testes verificam pontuação. A conferência manual do endereço publicado examina as interações da página.
 
-#Etapa 01 Preparação do projeto e das contas
+# Etapa 01 Preparação do projeto e das contas
 15 minutos   Responsabilidade das ferramentas e controle das mudanças
 A equipe vai manter um quiz de três perguntas. Cada acerto vale um ponto. Uma atualização deve passar pelos testes antes de chegar ao endereço publicado.
 Ações da equipe
@@ -51,7 +51,7 @@ Q02  Que problema operacional pode ocorrer se cada integrante publicar uma cópi
 Resposta : Em um repositório centralizado e sem registro de versões, ocorrem conflitos, perda de codigo e sobrescritas de alterações entre os integrantes , divergência entre o código local de cada membro e a versão publicada no ar
 Evidência. Anote no arquivo de respostas o link do repositório e o nome da branch.
 
-#Etapa 02 Código inicial e primeiro commit
+# Etapa 02 Código inicial e primeiro commit
 20 minutos   Versionamento e estrutura do repositório
 Os arquivos do quiz precisam manter os caminhos esperados pelos testes e pela publicação.
 Ações da equipe
@@ -73,7 +73,7 @@ Q04  O que pode acontecer com nosso pipeline se site/index.html ficar dentro de 
 Resposta : O pipeline perde a referência dos caminhos configurados tanto nos testes quanto na etapa de empacotamento para publicação.
 Evidência. Copie a mensagem e o identificador curto do commit. Para consultar, use o histórico de commits da aba Code ou History em um arquivo.
 
-#Etapa 03 Mudança identificável e histórico
+# Etapa 03 Mudança identificável e histórico
 15 minutos   Rastreabilidade entre alterações e versões
 Você vai criar uma segunda versão para reconhecer a relação entre uma alteração e seu commit.
 Ações da equipe
@@ -92,7 +92,7 @@ Q06  A mudança do título já iniciou algum teste automático neste momento? O 
 Resposta: Ainda não iniciou nenhum teste automático. Para que isso aconteça, é necessário estruturar os testes automatizados no projeto e configurar o arquivodo GitHub Actions
 Evidência. Registre o identificador do novo commit e descreva em uma frase a diferença entre as duas versões.
 
-#Etapa 04 Regra de negócio que será protegida
+# Etapa 04 Regra de negócio que será protegida
 15 minutos   Critério verificável de qualidade
 A função de pontuação transforma respostas em pontos. Os testes vão verificar essa regra de forma independente da navegação pela página.
 Ações da equipe
@@ -122,7 +122,7 @@ Q08  Defina o resultado esperado para três acertos e para nenhuma resposta marc
 Resposta: O resultado esperado com três acertos é 3 pontos, já com nenhum acerto, 0 pontos. A de que todo o processo pode acontecer completamente como o esperado OU NÃO, e isso requer testes. 
 Evidência. Escreva no arquivo de respostas os dois resultados previstos e o caminho da função.
 
-#Etapa 05 Testes automatizados e comando do projeto
+# Etapa 05 Testes automatizados e comando do projeto
 20 minutos   Execução repetível das verificações
 Um comando registrado no projeto permitirá executar as mesmas verificações a cada alteração.
 Ações da equipe
@@ -147,7 +147,7 @@ Q10  Se o runner executar zero testes e terminar sem erro, isso é evidência su
 Resposta : Não é evidência suficiente para liberar a versão. Quando zero testes são executados, o pipeline encerra sem erro apenas porque nenhuma asserção falhou, mas nenhuma regra de negócio foi realmente verificada
 Evidência. Registre os caminhos do arquivo de teste e do package.json e o comando definido para os testes.
 
-#Etapa 06 Primeiro workflow de integração contínua
+# Etapa 06 Primeiro workflow de integração contínua
 25 minutos   Pipeline definido como código
 O workflow descreve os eventos, o ambiente e os comandos que o GitHub executará.
 Ações da equipe
@@ -175,7 +175,7 @@ Q12  Qual é a vantagem de registrar o workflow no mesmo histórico do código d
 Resposta : Manter o pipeline como código (Pipeline as Code) no mesmo repositório garante que as regras de build, teste e implantação evoluam junto com o código-fonte
 Evidência. Registre o caminho do YAML e o identificador do commit que o criou.
 
-#Etapa 07 Execução no Actions e leitura dos logs
+# Etapa 07 Execução no Actions e leitura dos logs
 15 minutos   Ambiente de execução e evidência observável
 Agora é preciso verificar qual revisão rodou, em qual ambiente e com qual resultado.
 Ações da equipe
@@ -201,7 +201,7 @@ Q14  Que dados do log você registraria para comprovar que esta revisão foi ver
 Resposta: ara comprovar a verificação da revisão, deve-se registrar o hash do commit executado, a branch (main), o evento disparador (push), a versão do Node.js exibida no passo Preparar Node.js e o sumário final do passo Executar testes (total de 5 testes executados, 5 aprovados e 0 falhas)
 Evidência. Cole os links da execução automática e da manual e o resumo real dos testes. Identifique o evento observado em cada uma.
 
-#Etapa 08 Falha controlada e correção
+# Etapa 08 Falha controlada e correção
 25 minutos   Feedback rápido e diagnóstico
 Uma alteração intencional vai violar a regra de pontuação e produzir um resultado de teste reprovado.
 Ações da equipe
@@ -224,7 +224,7 @@ Q16  Por que reexecutar a execução defeituosa não substitui fazer o commit da
 Resposta : Porque o botão Re-run jobs executa novamente o pipeline apontando exatamente para o mesmo identificador de commit defeituoso (Demonstra falha na pontuacao), onde o código-fonte continua contendo pontos += 2. Como o teste é determinístico, ele continuará falhando. Somente um novo commit (Corrige pontuacao) gera uma nova revisão no histórico com pontos += 1, permitindo que o GitHub Actions valide o código corrigido em uma nova execução.
 Evidência. Registre links das execuções com erro e corrigida. Copie esperado e recebido de pelo menos um teste reprovado.
 
-#Etapa 09 Publicação condicionada e configuração do Pages
+# Etapa 09 Publicação condicionada e configuração do Pages
 25 minutos   Dependência entre jobs e implantação contínua
 A mesma automação passará a publicar os arquivos após a aprovação dos testes.
 Ações da equipe
@@ -251,7 +251,7 @@ Q18  Como a publicação automática deste exercício caracteriza implantação 
 Resposta: Este exercício caracteriza Implantação Contínua porque toda alteração enviada à branch main que passa automaticamente pela etapa de testes é empacotada e publicada em produção (GitHub Pages) sem qualquer intervenção manual
 Evidência. Registre o commit que alterou o workflow e copie a linha que conecta os jobs.
 
-#Etapa 10 Artefato publicado e mudança visível
+# Etapa 10 Artefato publicado e mudança visível
 20 minutos   Empacotamento e verificação da implantação
 Vamos acompanhar os arquivos selecionados para publicação e conferir a aplicação no endereço real.
 Ações da equipe
@@ -273,7 +273,7 @@ Q20  Que evidências ligam a alteração do título à versão que está no ende
 Resposta : A rastreabilidade ponta a ponta é comprovada pela cadeia: (1) o hash do commit Atualiza titulo publicado em site/index.html; (2) a execução do workflow CI/CD do Quiz vinculada a esse mesmo hash, mostrando os jobs Testar pontuacao e Publicar site concluídos com sucesso; (3) o log do passo Publicar no GitHub Pages exibindo a URL do ambiente de implantação; e (4) a visualização do novo título Quiz Cloud e DevOps versao 2 ao recarregar o endereço publicado.
 Evidência. Registre o endereço do site, o commit do novo título e o link da execução que publicou essa mudança.
 
-#Etapa 11 Bloqueio de uma versão com defeito
+# Etapa 11 Bloqueio de uma versão com defeito
 20 minutos   Controle da publicação por verificações
 Agora já existe um site publicado. Vamos verificar como uma alteração com erro afeta o próximo deploy.
 Ações da equipe
@@ -290,7 +290,7 @@ Q22  Como a mesma evidência demonstra integração contínua e controle da impl
 Resposta: A Integração Contínua (CI) é demonstrada pela execução automática da suíte de testes a cada push na branch main, fornecendo feedback imediato ao reprovar a revisão defeituosa no job testes. Já o controle da implantação (CD) é comprovado pelo bloqueio automático do job publicar (status skipped), que atua como uma barreira de qualidade (quality gate) impedindo que o código com regressão substitua a versão funcional em produção até que o commit de recuperação seja validado.
 Evidência. Registre o link da execução com testes reprovados e publicar skipped e o link da recuperação com ambos aprovados.
 
-#Etapa 12 Novo teste e explicação individual do pipeline
+# Etapa 12 Novo teste e explicação individual do pipeline
 15 minutos   Manutenção das verificações e aplicação do aprendizado
 Você vai acrescentar um caso de teste e explicar como a configuração controla a publicação.
 Ações da equipe
