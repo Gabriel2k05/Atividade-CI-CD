@@ -3,6 +3,7 @@
 Roteiro do aluno
 Construa um pipeline para o quiz Cloud e DevOps. Em cada etapa, execute as ações, registre sua previsão e explique o resultado com evidências. Ao final, você terá acompanhado uma revisão do código desde o commit até a implantação.
 Equipe e integrantes:
+Allan Gabriel da Silva Barbosa Santos,
 Anna Caroline Silva Abade dos Santos,
 Ednei dos Santos Nascimento Junior,
 Erik Fernandes Santos,
